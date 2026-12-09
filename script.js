@@ -54,3 +54,23 @@ which is complicated");
 console.log(`to create
 new line in backticks
 is much easier`);
+
+//----------------------------
+// type conversion
+//----------------------------
+
+const typeconv = "2007";
+console.log(typeconv + 18); // this will concatenate the string and nummber cause it is a string
+// the Number() function will convert the string to nuber
+
+console.log(Number(typeconv) +18); // this will add the number to the string
+// the String() fuction is used to conver the number to string
+console.log(String(23));
+
+//type coercion
+console.log("I am " + 23 + " years old"); // this will concatenate the string and number 
+// the type coercion means when we are using more than one data type in an opetation,
+//the javascript will convert the data type to the one that is needed to complete the operation
+console.log("23"- "10" - 3); // this will subtract the string and number
+console.log("23" + "10" + 3); // this will concatenate
+// if we use other operators like *, /, %, >, they will perfrom the mathematical operations only
