@@ -74,3 +74,17 @@ console.log("I am " + 23 + " years old"); // this will concatenate the string an
 console.log("23"- "10" - 3); // this will subtract the string and number
 console.log("23" + "10" + 3); // this will concatenate
 // if we use other operators like *, /, %, >, they will perfrom the mathematical operations only
+
+//----------------------------
+// thruthy and falsy values
+//----------------------------
+
+console.log(Boolean(0)); // false
+console.log(Boolean(undefined)); //false
+console.log(Boolean("")); //false
+console.log(Boolean(null)); //false
+console.log(Boolean(" ")); //true
+console.log(Boolean("mohan")); //true
+console.log(Boolean({})); //true
+console.log(Boolean('0')) //true
+// In this we get false only when the value is 0, undefined, null, or empty string. All other values are true.
