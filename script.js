@@ -88,3 +88,25 @@ console.log(Boolean("mohan")); //true
 console.log(Boolean({})); //true
 console.log(Boolean('0')) //true
 // In this we get false only when the value is 0, undefined, null, or empty string. All other values are true.
+
+//----------------------------
+// equality operator
+//----------------------------
+
+// == is called loose equality operator and === is called strict equality operator
+if (18 === 18)
+{
+    console.log("you are adult");
+    if(18 === "18")
+    {
+        console.log("you are adult"); // this will not be printed cause this will compare the data type also
+    }
+}
+if(18 == 18)
+{
+    console.log("adult");
+    if(18 == "18")
+    {
+        console.log("adult"); // this will be printed cause here type corercion is used to convert string to number
+    }
+}
